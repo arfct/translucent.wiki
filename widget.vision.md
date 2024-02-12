@@ -1,7 +1,7 @@
 Welcome to the widget.vision wiki!
 
 
-## Creating a link
+## Creating a widget.vision link
 
 The basic form for a widget.vision link is:
 `widget-https://example.com`
@@ -10,6 +10,8 @@ The basic form for a widget.vision link is:
 
 Extra options can be added to the end of a link by adding "#wv?" followed by a query string:
 `widget-https://example.com#wv?size=400x600`
+
+Not all of these options are exposed in the UI, but some may be customized on the backside.
 
 ### Parameters
 
