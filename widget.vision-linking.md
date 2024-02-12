@@ -1,6 +1,3 @@
-Welcome to the widget.vision wiki!
-
-
 ## Creating a widget.vision link
 
 The basic form for a widget.vision link is:
