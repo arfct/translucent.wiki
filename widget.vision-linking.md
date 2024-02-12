@@ -7,6 +7,7 @@ The basic form for a widget.vision link is:
 
 Extra options can be added to the end of a link by adding "#wv?" followed by a query string:
 `widget-https://example.com#wv?size=400x600`
+Note that this can follow a standard fragment `index.html#about#wv?...`, and will be removed when rendered.
 
 Not all of these options are exposed in the UI, but some may be customized on the backside.
 
