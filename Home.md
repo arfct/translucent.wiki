@@ -1,4 +1,4 @@
-<img src="https://github.com/arfct/widget.vision/assets/563095/9caf91c8-8f8f-4c9b-8574-f1d984b27267" alt="drawing" width="200"/>
+<img src="https://github.com/arfct/widget.vision/assets/563095/2fc39cb6-9eb1-4df2-8761-5f2367c20d70" alt="drawing" width="200"/>
 
 # widget.vision wiki
 
@@ -11,8 +11,8 @@ The basic form for a widget.vision link is:
 ## Extra Options
 
 Extra options can be added to the end of a link by adding "#wv?" followed by a query string:
-`widget-https://example.com#wv?size=400x600&zoom=0.5`
-Note that this can follow a standard fragment `index.html#about#wv?...`, and will be removed when rendered.
+`widget-https://example.com?widget=vision&size=400x600&zoom=0.5`
+Note that this can follow a standard query `index.html?ic=x?widget=vision&...`, and will be removed when rendered.
 
 Not all of these options are exposed in the UI, but some may be customized on the backside.
 
