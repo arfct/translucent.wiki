@@ -1,9 +1,11 @@
-<img src="https://github.com/arfct/widget.vision/assets/563095/2fc39cb6-9eb1-4df2-8761-5f2367c20d70" alt="drawing" width="200"/>
-
-# widget.vision wiki
+<img src="https://github.com/arfct/translucent/assets/563095/de2bb2bd-0db2-46e8-8f01-45d145da0ed4" alt="drawing" width="200"/>
 
 
-## Creating a widget.vision link
+
+# translucent.wiki
+
+
+## Creating a translucent link
 
 The basic form for a widget.vision link is:
 `widget-https://example.com`
