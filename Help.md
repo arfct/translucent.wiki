@@ -11,8 +11,7 @@ Pages come from a few different places:
 Once they're added to Translucent, you can customize the page from the menu above the window (•••)
 
 ### Customizing pages
-
-
+* [Customization Reference](https://github.com/arfct/translucent/wiki)
 
 ## Need help?
 
