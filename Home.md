@@ -2,7 +2,7 @@
 
 ## Need help? Have suggestions?
 * Visit the [Discord Thread](https://discord.com/channels/1041515821308063805/1207014461613805618) or [Reddit Thread](https://www.reddit.com/r/VisionPro/comments/1bo1wn5/translucent_spatial_web_apps/) to share feedback and ideas.
-* [Open an issue](https://github.com/arfct/translucent/issues) for any bugs or feature requests - please include screenshots.
+* [Open an issue](https://github.com/arfct/translucent/issues) for any bugs or feature requests
 
 ## How to use Translucent
 
