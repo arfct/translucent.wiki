@@ -1,8 +1,27 @@
 
-## Creating a translucent link
+
+## Metadata and Custom Links
+
+Sites can have metadata attached to them in three ways:
+* Embedding a meta tag with the Translucent overrides inside.
+* Sharing via the Customize view (or with a link crafted by hand)
+* Inclusion in https://translucent.directory
+
+## Adding a meta tag for a site you manage
+
+Include this meta tag to provide default values for the translucent window. 
+The content is a query parameter string that matches the links, above.
+
+`<meta name="widget" content="?v=1&size=400x600">`
+
+## Creating a translucent link for customizing other sites
 
 The basic form for a translucent link is:
-`widget-https://example.com`
+`widget-https://example.com?v=1...`
+
+it can also begin with:
+`https://translucent.site/example.com?v=1...`
+
 
 ## Extra Options
 
@@ -31,4 +50,3 @@ Not all of these options are exposed in the UI, but some may be customized on th
 |remove	|string	|css selector for items to remove	|
 |clear	|string	|css selector for items with transparent background	|
 
-        
