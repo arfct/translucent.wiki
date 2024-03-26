@@ -1,5 +1,7 @@
 ## Customizing sites
 
+Open the site customization view from the ••• menu above the window. These changes will be saved on your copy, and will be included if you share a link to a site.
+
 * **Title**: title for dashboard
 * **URL**: location to load when opening page
 * **Style**: Tranparent or Glass window style
