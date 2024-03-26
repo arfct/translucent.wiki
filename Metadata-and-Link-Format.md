@@ -17,11 +17,7 @@ The content is a query parameter string that matches the links, above.
 ## Creating a translucent link for customizing other sites
 
 The basic form for a translucent link is:
-`widget-https://example.com?v=1...`
-
-it can also begin with:
-`https://translucent.site/example.com?v=1...`
-
+`widget-https://example.com/path` or `https://translucent.site/example.com/path`
 
 ## Extra Options
 
