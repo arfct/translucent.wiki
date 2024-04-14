@@ -45,4 +45,18 @@ Not all of these options are exposed in the UI, but some may be customized on th
 |vw	|int	|viewport width	|
 |remove	|string	|css selector for items to remove	|
 |clear	|string	|css selector for items with transparent background	|
+|config |json   |json block of native UI properties (see below) |
 
+```
+{
+  "tabs": [ // Tabs to be shown to the left of the window
+    {"label": "label", "image": "sf.symbol", "url": "https: or javascript:..."}
+  ],
+  "tools": [ // Tools displayed below the window
+    {"label": "label", "image": "sf.symbol", "url": "https: or javascript:..."}
+  ]
+  "settings": [ // Additional settings shown on the configuration window
+    {"label": "label", "image": "sf.symbol"}
+  ]
+}
+```
